@@ -4,36 +4,26 @@
 
 ## Table of Contents
 
-### PHP
+* [PHP](#php)
+  * [Whitespace](#php--whitespace)
+  * [Classes](#php--classes)
+  * [Functions](#php--functions)
+  * [Arrays](#php--arrays)
+* [CSS](#css)
+  * [Sass](#sass)
+  * [naming](#naming)
+  * [compiling](#compiling)
+* [Javascript](#javascript)
+  * [modules](#modules)
+  * [naming](#naming)
 
-1. [Whitespace](#whitespace)
-1. [Classes](#classes)
-1. [Functions](#functions)
-
-### CSS
-
-1. [Whitespace](#whitespace)
-1. [Classes](#classes)
-1. [Functions](#functions)
-
-### JAVASCRIPT
-
-1. [Whitespace](#whitespace)
-1. [Classes](#classes)
-1. [Functions](#functions)
-
-### HTML
-
-1. [Whitespace](#whitespace)
-1. [Classes](#classes)
-1. [Functions](#functions)
-
-## PHP
+PHP
+===
 
 > **Note**: this guide follows the PSR2 standard with some minor alterations to fit our code base.
 
-### Whitespace
-- [1.1](#whitespace)
+<a name="php--whitespace"></a><a name="1.1"></a>
+[](#whitespace) **Whitespace**
 
 Parenthesis MUST have a single space between opening brace
 
@@ -67,7 +57,9 @@ if ( $this === true )
 if ($this===true)
 ```
 
-### Classes
+<a name="php--classes"></a><a name=""></a>
+[](#php--classes) **Classes**
+
 Class names must be in  Pascal Case (Upper Camel Case)
 
 ```
@@ -79,7 +71,10 @@ class someClassName {
 class some_class_name {
 class SOME_CLASS_NAME {
 ```
-### Functions
+
+<a name="php--functions"></a><a name=""></a>
+[](#php--functions) **Functions**
+
 Function names must be in Snake Case
 
 ```
@@ -93,6 +88,18 @@ function NEITHERISTHIS() {
 function andthisaswell() {
 ```
 
+<a name="php--arrays"></a><a name=""></a>
+[](#php--arrays) **Arrays**
+
+PHP Arrays MUST use the bracket symobl instead of array()
+
+```
+// Good
+$my_array = [];
+
+// Bad
+$my_bad_array = array();
+```
 
 ### Javascript
 
