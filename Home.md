@@ -33,6 +33,8 @@
 > **Note**: this guide follows the PSR2 standard with some minor alterations to fit our code base.
 
 ### Whitespace
+- [1.1](#whitespace)
+
 Parenthesis MUST have a single space between opening brace
 
 ```
